@@ -1,16 +1,14 @@
-class Rectangle:
+class Shape:
     def __init__(self, width, height):
         self.width = width
         self.height = height
-
-    def area(self):
+class Rectangle(Shape):
+    def calculate_area(self):
         return self.width * self.height
-
-    def perimeter(self):
-        return 2 * (self.width + self.height)
-
-
-rectangle1 = Rectangle(5, 7)
-
-print("Area:", rectangle1.area())
-print("Perimeter:", rectangle1.perimeter())
+class Square(Shape):
+    def calculate_area(self):
+        return self.width * self.height
+rectangle = Rectangle(10, 5)
+square = Square(6, 6)
+print("Rectangle area:", rectangle.calculate_area())
+print("Square area:", square.calculate_area())
